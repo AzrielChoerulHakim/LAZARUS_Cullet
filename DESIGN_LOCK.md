@@ -1,15 +1,7 @@
-# Cullet — baseline terkunci
+# Cullet — baseline terkunci, revisi identitas 2
 
-**Status: LOCKED — 4 Desember 2026.** Instruksi pemilik: pelajari dan kunci versi ini. Jangan ubah konsep, bahasa visual, palet, struktur narasi, tipografi, aset atau mekanisme scroll tanpa instruksi eksplisit pemilik. Perbaikan teknis yang diizinkan juga harus menjaga identitas ini. Lock adalah aturan pengembangan terdokumentasi, bukan branch protection atau pengesahan hasil visual.
+Status LOCKED setelah revisi yang diotorisasi pemilik pada 4 Desember 2026. Baseline sebelumnya: `62776a7c16aa77539245c097639bd14dd70c4d65`. Entry point index.html.
 
-## Identitas yang dipertahankan
-Portofolio desain grafis; violet, merah, hijau asam; transformasi kontur Canvas, kurva, slider dan bab tersinkronisasi.
-Bahasa Indonesia, profil dan proyek ilustratif, kredit foto sumber pada halaman. Tidak ada testimoni klien nyata yang diklaim.
+Buku kerja desainer grafis: satu proses generatif diikuti tiga artefak grafis dengan batasan desain yang konkret.
 
-## Sumber kanonis
-- Entry point independen: `index.html` (HTML, CSS, JS mandiri).
-- Sumber [galeri Lazarus Dev](https://github.com/AzrielChoerulHakim/lazarusdev/blob/ebe5c4a8f467e56edbaba726e7439512c7a27791/desain/cullet.html), commit `ebe5c4a8f467e56edbaba726e7439512c7a27791`, blob `41b52669ea65fbb9173888f4f4ce9223af1b4871`.
-- Perubahan transfer saja: link galeri dan pemesanan absolut serta marker release `cullet-locked-20261204`. Tidak ada redesign atau perubahan perilaku visual.
-
-## QA
-Commit transfer bukan bukti lulus visual. Browser, mobile fisik, pemuatan gambar eksternal, deployment dan aksesibilitas perlu verifikasi terpisah. Jangan menyatakan lulus tanpa bukti.
+Tipografi: Barlow Condensed / Barlow. Palet dan mekanisme visual utama dipertahankan. Perubahan hanya pematangan profil, artefak ilustratif, diksi, hierarki type, serta koreksi teknis yang terkait. Jangan redesign atau mengganti identitas tanpa instruksi eksplisit. Tidak ada klaim klien nyata. Lihat TYPE_SPEC.md dan TONE_OF_VOICE.md untuk keputusan terbaru. Dokumen kontrak lama jika ada merupakan arsip historis. Penguncian bukan branch protection, dan bukan pengesahan QA. Browser, pemuatan foto/font, serta visual QA belum dinyatakan lolos.
