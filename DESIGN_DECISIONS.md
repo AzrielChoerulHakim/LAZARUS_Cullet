@@ -1,14 +1,4 @@
-# Design decisions
+# Cullet / Fractured Continuity
+Owner explicitly requested a from-zero reconstruction after approving Thermal Residue. Existing Juno persona, print art, violet palette, contour code and layouts are not reused. Retain Cullet catalogue identity, external gallery/order paths and iframe integration. New original showcase: six states of a single imagined mineral slab, and three original print applications generated from the same geometry. No fictional client or manufacturing claims.
 
-
-## Visual polish — 2026-12-17
-Improve separation and chromatic legibility of the contour demonstration and make the printed work feel like an exhibition.
-Retain the established palette, font families, source attribution, content and all existing interaction logic. This is a scoped composition revision, not a catalogue identity change.
-
-### Source delivery — 2026-12-17
-Owner explicitly requested direct main source commit on 2026-12-17 after being informed of incomplete predeployment QA; not a release-ready certification. Automatic deployment may follow.
-
-- Scoped core geometry and interaction passed at 320, 390, 1440 and 844x390; mobile reverse, text resize, spacing and reduced-motion checks passed.
-- Formal predeployment gate incomplete; no independent visual verification or full release sign-off.
-- User explicitly instructed direct main source commit despite disclosed gaps.
-- Rollback baseline: `b9a92b86182b02624da1dd3d7231e89e93cb2bc0`. Revert the polish commit rather than force-push.
+Carbonised Surface (too uniformly dark), Oxidised Mineral (too much oxide), Cooled Thermal Mass (selected: carbon, pale fired clay, localized copper-red fracture planes and ash paper). Palette chosen from the material metaphor. Typography: Fractured Alignment (chosen) over centered Structural Mass or conventional Material Contrast; native Barlow Condensed/Barlow web fonts already used and licensed. Original geometric material rendered by deterministic Canvas with fixed seeded surface microstructure, thickness and directional light. Scroll and controls share a single illustrative state; no scientific data or copied reference. Desktop asymmetric composition; mobile vertical crop, unpinned stage, text separate from material. Source baseline 7a48b36e44fac3cd5406a4d5740d8c897d4ced68; OS 199214c0aac8de3a5aeb427d4a73885b32120afb. Formal release gate not passed.

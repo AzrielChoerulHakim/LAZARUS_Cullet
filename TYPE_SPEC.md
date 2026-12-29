@@ -1,9 +1,2 @@
-# TYPE SPEC — Cullet / revisi identitas
-
-Sumber kata: konten profil contoh pada index.html, bukan CV klien. Bahasa Indonesia. Tesis: Buku kerja desainer grafis: satu proses generatif diikuti tiga artefak grafis dengan batasan desain yang konkret.
-
-Tiga spesimen dengan kata yang sama tersedia di [type-specimens.html](type-specimens.html). Pilihan C disusun dari kebutuhan baca; A = hierarki restrained, B = editorial voice-led, C = compact/density-led. Alternatif lainnya ditolak karena tidak sejalan dengan mekanisme utama; penilaian optik masih menunggu render.
-
-Font terpilih: Barlow Condensed / Barlow. Sumber lisensi terbuka: https://github.com/google/fonts/blob/main/ofl/barlowcondensed/OFL.txt ; https://github.com/google/fonts/blob/main/ofl/barlow/OFL.txt. Font disajikan melalui Google Fonts, display swap; tidak ada font biner yang disalin. Fallback: Arial Narrow, Arial, sans-serif. Heading memakai tracking lebih longgar dan line-height di atas versi lama; angka operasional memakai tabular numerals bila tersedia. CTA dan label ditulis dengan bahasa yang dapat dipahami. Ukuran mobile menyesuaikan kata yang panjang.
-
-Status: NOT YET VERIFIED. Render 320/390/640/768/1024/1440, landscape, 200%, text-spacing override, font-blocked, contrast, pembacaan independen, serta inspeksi per bagian diperlukan. Spesimen merupakan HTML, bukan screenshot atau bukti lolos.
+# Cullet typography
+Existing Barlow Condensed and Barlow (SIL OFL; https://github.com/google/fonts/tree/main/ofl/barlowcondensed and https://github.com/google/fonts/tree/main/ofl/barlow). Existing Google Fonts delivery with display swap; Arial Narrow/Arial/system fallback, no copied binaries. Display 700, body 400–600, controls 600. Body 17–18px, leading 1.55; body measure 48ch; tabular progress. Same-copy specimens: structural mass, fractured alignment (selected), material contrast. Selection based on the Cullet material study and clear separation between art and copy, not measured render yet. Headline wraps naturally; mobile uses rem-based clamped sizes. Six-width, contrast, fallback and 200% review pending.

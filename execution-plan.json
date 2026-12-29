@@ -3,40 +3,50 @@
   "orchestrationVersion": 1,
   "project": {
     "repository": "AzrielChoerulHakim/LAZARUS_Cullet",
-    "baseCommit": "b9a92b86182b02624da1dd3d7231e89e93cb2bc0",
-    "osRevision": "f6770271a1a1a0fe3f0209a8faada238331d3a3e"
+    "baseCommit": "7a48b36e44fac3cd5406a4d5740d8c897d4ced68",
+    "osRevision": "199214c0aac8de3a5aeb427d4a73885b32120afb"
   },
   "task": {
     "type": "visual-revision",
-    "objective": "Improve separation and chromatic legibility of the contour demonstration and make the printed work feel like an exhibition.",
+    "objective": "Latest owner directive: rebuild Cullet entirely from zero; discard old persona, visual system, artwork and rendering implementation. Original Thermal Residue design showcase.",
     "surfaces": [
-      "ui"
+      "ui",
+      "motion"
     ],
     "paths": [
       "index.html",
-      "execution-plan.json",
-      "qa/",
+      "cullet.css",
+      "material.js",
+      "type-specimens.html",
+      "TYPE_SPEC.md",
       "DESIGN_DECISIONS.md",
-      "TYPE_SPEC.md"
+      "DESIGN_LOCK.md",
+      "README.md",
+      "TONE_OF_VOICE.md",
+      "execution-plan.json",
+      "reference-engineering-plan.json",
+      "scroll-plan.json",
+      "qa/",
+      "COMPOSITION_REVISION.md",
+      "IDENTITY_REVISION.md"
     ],
     "preserve": [
-      "Approved visual identity and current palette",
-      "Original source artwork and attribution",
-      "Existing interaction and reduced-motion behavior",
-      "Existing URLs and content"
+      "Cullet official catalogue direction",
+      "Gallery and order URLs, embed integration"
     ],
     "acceptance": [
-      "Specific visual composition improvement",
-      "No horizontal overflow at 320 and 390 CSS px",
-      "Desktop and mobile QA before main"
+      "Continuous six-state material, no fabricated physical values",
+      "Thermal Residue across sculpture and print",
+      "Responsive recomposition and static readout",
+      "Rendered QA at six widths and scroll/keyboard/reduced-motion checks"
     ]
   },
   "visual": {
     "directionId": "cullet",
     "existingIdentity": "Organic material transformation",
     "priorDirectionId": "cullet",
-    "rationale": "Improve separation and chromatic legibility of the contour demonstration and make the printed work feel like an exhibition.",
-    "changeAuthorization": "",
+    "rationale": "Latest owner directive: rebuild Cullet entirely from zero; discard old persona, visual system, artwork and rendering implementation. Original Thermal Residue design showcase.",
+    "changeAuthorization": "Owner approved LMEP, then explicitly instructed delete everything in Cullet and rebuild from zero.",
     "designContract": "",
     "conceptMap": []
   },
@@ -46,7 +56,7 @@
       "role": "orchestration",
       "status": "manual",
       "reason": "orchestration for scoped visual revision",
-      "basis": "Pinned Design OS master/SOP/AGENTS read.",
+      "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route",
       "actions": [
         {
           "kind": "read",
@@ -59,15 +69,11 @@
       "role": "engineering",
       "status": "manual",
       "reason": "Improve separation and chromatic legibility of the contour demonstration and make the printed work feel like an exhibition.",
-      "basis": "Actual Git checkout and shell; Chromium local runtime installed.",
+      "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route",
       "actions": [
         {
           "kind": "read",
           "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        },
-        {
-          "kind": "local-write",
-          "target": "/workspace/scratch/86082a0b765f/repos/LAZARUS_Cullet"
         }
       ]
     },
@@ -76,7 +82,7 @@
       "role": "verification",
       "status": "manual",
       "reason": "verification for scoped visual revision",
-      "basis": "Actual Chromium/Playwright runtime for baseline and checks.",
+      "basis": "Live baseline observed in cloud browser; actual new-source verification pending",
       "actions": [
         {
           "kind": "read",
@@ -89,7 +95,7 @@
       "role": "repository",
       "status": "loaded",
       "reason": "repository for scoped visual revision",
-      "basis": "GitHub connector repository fetch succeeded; repo write authorized.",
+      "basis": "GitHub connector fetched target branch/tree and source",
       "actions": [
         {
           "kind": "read",
@@ -98,7 +104,7 @@
         {
           "kind": "repo-write",
           "target": "AzrielChoerulHakim/LAZARUS_Cullet",
-          "authorization": "Owner explicitly requested direct main source commit on 2026-12-17 after being informed of incomplete predeployment QA; not a release-ready certification. Automatic deployment may follow."
+          "authorization": "Owner approved implementation directly on GitHub and non-forced main update; existing automatic deployment may follow."
         }
       ]
     },
@@ -107,7 +113,7 @@
       "role": "visual-review",
       "status": "manual",
       "reason": "visual-review for scoped visual revision",
-      "basis": "Read current anti-generic skill and audit rubric.",
+      "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route",
       "actions": [
         {
           "kind": "read",
@@ -120,7 +126,59 @@
       "role": "mobile",
       "status": "manual",
       "reason": "mobile for scoped visual revision",
-      "basis": "Read current mobile integrity skill and QA matrix.",
+      "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route",
+      "actions": [
+        {
+          "kind": "read",
+          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
+        }
+      ]
+    },
+    {
+      "name": "lazarus-type-director",
+      "role": "typography",
+      "status": "manual",
+      "reason": "Owner-approved visual reconstruction",
+      "basis": "Pinned specialist guidance and source inspected; manual single-worker route",
+      "actions": [
+        {
+          "kind": "read",
+          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
+        }
+      ]
+    },
+    {
+      "name": "lazarus-voice-director",
+      "role": "voice",
+      "status": "manual",
+      "reason": "Owner-approved visual reconstruction",
+      "basis": "Pinned specialist guidance and source inspected; manual single-worker route",
+      "actions": [
+        {
+          "kind": "read",
+          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
+        }
+      ]
+    },
+    {
+      "name": "lazarus-reference-atlas",
+      "role": "reference",
+      "status": "manual",
+      "reason": "Owner-approved visual reconstruction",
+      "basis": "Pinned specialist guidance and source inspected; manual single-worker route",
+      "actions": [
+        {
+          "kind": "read",
+          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
+        }
+      ]
+    },
+    {
+      "name": "lazarus-scroll-director",
+      "role": "scroll",
+      "status": "manual",
+      "reason": "Owner-approved visual reconstruction",
+      "basis": "Pinned specialist guidance and source inspected; manual single-worker route",
       "actions": [
         {
           "kind": "read",
@@ -131,40 +189,38 @@
   ],
   "delivery": {
     "mode": "direct-main",
-    "authorization": "Owner explicitly requested direct main source commit on 2026-12-17 after being informed of incomplete predeployment QA; not a release-ready certification. Automatic deployment may follow."
+    "authorization": "Owner approved implementation directly on GitHub and non-forced main update; existing automatic deployment may follow."
   },
   "qa": {
     "commit": "",
-    "environment": "Local headless Chromium/Playwright; original-URL remote image/font cache; production not verified.",
+    "environment": "GitHub connector source delivery; cloud browser baseline",
     "checks": [],
     "limitations": [
-      "Scoped core geometry and interaction passed at 320, 390, 1440 and 844x390; mobile reverse, text resize, spacing and reduced-motion checks passed.",
-      "Formal predeployment gate incomplete; no independent visual verification or full release sign-off.",
-      "User explicitly instructed direct main source commit despite disclosed gaps."
+      "Official local checkout plan/release checks pending; direct GitHub source delivery explicitly authorized. No claim of release readiness."
     ]
   },
   "engineering": {
     "version": 1,
     "risks": [
       {
-        "risk": "Narrow columns or type may clip on small screens; existing photography may fail because it is remote.",
-        "mitigation": "Test 320/390 and wide screens, preserve source aspect ratios and fallback, keep interaction script unchanged."
+        "risk": "Material may overpower text, rendering may fail on narrow screens",
+        "mitigation": "Separate semantic text and visual fields, CSS fallback, native scrolling and explicit controls."
       }
     ],
     "rollback": {
-      "sourceCommit": "b9a92b86182b02624da1dd3d7231e89e93cb2bc0",
-      "procedure": "Revert scoped polish commit (new commit), restore exact baseline source if needed.",
-      "trigger": "Core flow, readability or image composition regression.",
-      "dataRecovery": "No data changes."
+      "sourceCommit": "7a48b36e44fac3cd5406a4d5740d8c897d4ced68",
+      "procedure": "Revert the reconstruction with a new commit if required.",
+      "trigger": "Core visual or interaction regression",
+      "dataRecovery": "Static site; no data mutation."
     },
     "regression": {
-      "mode": "existing-regression",
-      "reason": "Run repository browser tests where present and compare responsive renders.",
+      "mode": "manual-observation",
+      "reason": "No project test runner present; check range, six controls, links, embedding and scroll against actual rendering.",
       "evidence": ""
     },
     "commands": [],
     "security": {
-      "notes": "",
+      "notes": "No dependency, credential, API or data changes. Existing external font and credited image retained.",
       "evidence": ""
     },
     "deployment": null
@@ -178,42 +234,70 @@
         "agent": "agency-orchestrator",
         "provider": "lazarus-execution",
         "worker": "root",
-        "basis": "Pinned Design OS master/SOP/AGENTS read."
+        "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route"
       },
       {
         "role": "engineering",
         "agent": "minimal-change-engineer",
         "provider": "manual-engineering",
         "worker": "root",
-        "basis": "Actual Git checkout and shell; Chromium local runtime installed."
+        "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route"
       },
       {
         "role": "verification",
         "agent": "reality-checker",
         "provider": "manual-verification",
         "worker": "root",
-        "basis": "Actual Chromium/Playwright runtime for baseline and checks."
+        "basis": "Live baseline observed in cloud browser; actual new-source verification pending"
       },
       {
         "role": "repository",
         "agent": "agency-orchestrator",
         "provider": "github",
         "worker": "root",
-        "basis": "GitHub connector repository fetch succeeded; repo write authorized."
+        "basis": "GitHub connector fetched target branch/tree and source"
       },
       {
         "role": "visual-review",
         "agent": "anti-generic-reviewer",
         "provider": "lazarus-anti-generic",
         "worker": "root",
-        "basis": "Read current anti-generic skill and audit rubric."
+        "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route"
       },
       {
         "role": "mobile",
         "agent": "mobile-integrity-auditor",
         "provider": "lazarus-mobile-integrity",
         "worker": "root",
-        "basis": "Read current mobile integrity skill and QA matrix."
+        "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route"
+      },
+      {
+        "role": "typography",
+        "agent": "typography-director",
+        "provider": "lazarus-type-director",
+        "worker": "root",
+        "basis": "Pinned specialist guidance and source inspected; manual single-worker route"
+      },
+      {
+        "role": "voice",
+        "agent": "voice-director",
+        "provider": "lazarus-voice-director",
+        "worker": "root",
+        "basis": "Pinned specialist guidance and source inspected; manual single-worker route"
+      },
+      {
+        "role": "reference",
+        "agent": "reference-engineer",
+        "provider": "lazarus-reference-atlas",
+        "worker": "root",
+        "basis": "Pinned specialist guidance and source inspected; manual single-worker route"
+      },
+      {
+        "role": "scroll",
+        "agent": "scroll-director",
+        "provider": "lazarus-scroll-director",
+        "worker": "root",
+        "basis": "Pinned specialist guidance and source inspected; manual single-worker route"
       }
     ],
     "handoffs": [],

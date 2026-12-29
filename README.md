@@ -1,7 +1,2 @@
-# Cullet
-
-Portofolio independen Lazarus Dev. Buka `index.html` atau jalankan server statis lokal.
-
-**Baseline terkunci:** lihat [DESIGN_LOCK.md](DESIGN_LOCK.md). Portofolio desain grafis; violet, merah, hijau asam; transformasi kontur Canvas, kurva, slider dan bab tersinkronisasi.
-
-Sumber snapshot: [lazarusdev @ ebe5c4a](https://github.com/AzrielChoerulHakim/lazarusdev/blob/ebe5c4a8f467e56edbaba726e7439512c7a27791/desain/cullet.html). Profil dan karya contoh bersifat fiktif; foto referensi bukan identitas atau dukungan terhadap persona. Kredit sumber ada pada halaman; akses aset eksternal dan rendering belum diverifikasi dalam transfer ini.
+# Cullet — Fractured Continuity
+From-zero static design showcase. Serve index.html, cullet.css and material.js from any static host. Original deterministic Canvas sculpture and print studies. Six illustrative states, native slider, phase buttons, semantic static content, reduced motion, iframe embed mode. External gallery and order links retained; no client persona or measured physical process. See design decisions and explicit QA limitations.
