@@ -1,2 +1,2 @@
 # Cullet — Fractured Continuity
-From-zero static design showcase. Serve index.html, cullet.css and material.js from any static host. Original deterministic Canvas sculpture and print studies. Six illustrative states, native slider, phase buttons, semantic static content, reduced motion, iframe embed mode. External gallery and order links retained; no client persona or measured physical process. See design decisions and explicit QA limitations.
+Self-contained static index.html, including CSS and original Canvas rendering, to support the established single-document hosting setup. Six illustrative states, native slider, phase controls, semantic static content and embedded mode. No manufacturing or client claims. See design decisions and QA limitations.
