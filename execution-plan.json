@@ -3,32 +3,24 @@
   "orchestrationVersion": 1,
   "project": {
     "repository": "AzrielChoerulHakim/LAZARUS_Cullet",
-    "baseCommit": "7a48b36e44fac3cd5406a4d5740d8c897d4ced68",
+    "baseCommit": "b0ba50a2f4d482156e769f525a07653d4d2abddb",
     "osRevision": "199214c0aac8de3a5aeb427d4a73885b32120afb"
   },
   "task": {
     "type": "visual-revision",
-    "objective": "Latest owner directive: rebuild Cullet entirely from zero; discard old persona, visual system, artwork and rendering implementation. Original Thermal Residue design showcase.",
+    "objective": "LMEP corrective reconstruction: make the material structure the page, instead of an isolated Canvas demo; continuous world across six acts, darker oxidized thermal material, original graphic applications.",
     "surfaces": [
       "ui",
       "motion"
     ],
     "paths": [
       "index.html",
-      "cullet.css",
-      "material.js",
-      "type-specimens.html",
-      "TYPE_SPEC.md",
-      "DESIGN_DECISIONS.md",
-      "DESIGN_LOCK.md",
-      "README.md",
-      "TONE_OF_VOICE.md",
       "execution-plan.json",
-      "reference-engineering-plan.json",
-      "scroll-plan.json",
+      "DESIGN_DECISIONS.md",
+      "README.md",
       "qa/",
-      "COMPOSITION_REVISION.md",
-      "IDENTITY_REVISION.md"
+      "scroll-plan.json",
+      "reference-engineering-plan.json"
     ],
     "preserve": [
       "Cullet official catalogue direction",
@@ -45,7 +37,7 @@
     "directionId": "cullet",
     "existingIdentity": "Organic material transformation",
     "priorDirectionId": "cullet",
-    "rationale": "Latest owner directive: rebuild Cullet entirely from zero; discard old persona, visual system, artwork and rendering implementation. Original Thermal Residue design showcase.",
+    "rationale": "LMEP corrective reconstruction: make the material structure the page, instead of an isolated Canvas demo; continuous world across six acts, darker oxidized thermal material, original graphic applications.",
     "changeAuthorization": "Owner approved LMEP, then explicitly instructed delete everything in Cullet and rebuild from zero.",
     "designContract": "",
     "conceptMap": []
@@ -193,10 +185,10 @@
   },
   "qa": {
     "commit": "",
-    "environment": "GitHub connector source delivery; cloud browser baseline",
+    "environment": "Connector source delivery; node syntax checked, live render pending",
     "checks": [],
     "limitations": [
-      "Official local checkout plan/release checks pending; direct GitHub source delivery explicitly authorized. No claim of release readiness."
+      "No local Chromium executable or complete local OS checkout in prior turn; formal plan/release validator and six-width QA not yet run."
     ]
   },
   "engineering": {
@@ -208,14 +200,14 @@
       }
     ],
     "rollback": {
-      "sourceCommit": "7a48b36e44fac3cd5406a4d5740d8c897d4ced68",
-      "procedure": "Revert the reconstruction with a new commit if required.",
+      "sourceCommit": "b0ba50a2f4d482156e769f525a07653d4d2abddb",
+      "procedure": "Revert this corrective reconstruction with a new commit if necessary.",
       "trigger": "Core visual or interaction regression",
       "dataRecovery": "Static site; no data mutation."
     },
     "regression": {
       "mode": "manual-observation",
-      "reason": "No project test runner present; check range, six controls, links, embedding and scroll against actual rendering.",
+      "reason": "Check live continuous material scene, native stage controls and gallery/choose links.",
       "evidence": ""
     },
     "commands": [],

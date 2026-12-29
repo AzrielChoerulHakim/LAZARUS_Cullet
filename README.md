@@ -1,2 +1,2 @@
 # Cullet — Fractured Continuity
-Self-contained static index.html, including CSS and original Canvas rendering, to support the established single-document hosting setup. Six illustrative states, native slider, phase controls, semantic static content and embedded mode. No manufacturing or client claims. See design decisions and QA limitations.
+Single-document static site. Six-act continuous scroll world on wide screens; static vertical material sequence on narrow or reduced-motion screens; original deterministic chipped mineral artwork, manual state inspection, print applications and existing Lazarus gallery/CTA. No factual manufacturing data. See DESIGN_DECISIONS.md and execution-plan.json for scope and check status.
