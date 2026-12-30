@@ -3,296 +3,31 @@
   "orchestrationVersion": 1,
   "project": {
     "repository": "AzrielChoerulHakim/LAZARUS_Cullet",
-    "baseCommit": "b0ba50a2f4d482156e769f525a07653d4d2abddb",
+    "baseCommit": "336c6be528ca245ea17a852c93e87f394f7b9ecc",
     "osRevision": "199214c0aac8de3a5aeb427d4a73885b32120afb"
   },
   "task": {
-    "type": "visual-revision",
-    "objective": "LMEP corrective reconstruction: make the material structure the page, instead of an isolated Canvas demo; continuous world across six acts, darker oxidized thermal material, original graphic applications.",
+    "type": "full-redesign",
+    "objective": "Approved Cullet LMEP 01–08, cobalt glass",
     "surfaces": [
-      "ui",
-      "motion"
-    ],
-    "paths": [
+      "package.json",
+      "cast.js",
+      "gallery.js",
+      "build.mjs",
       "index.html",
-      "execution-plan.json",
-      "DESIGN_DECISIONS.md",
+      "site.css",
+      "site.js",
+      "check.mjs",
+      "vercel.json",
       "README.md",
-      "qa/",
-      "scroll-plan.json",
-      "reference-engineering-plan.json"
-    ],
-    "preserve": [
-      "Cullet official catalogue direction",
-      "Gallery and order URLs, embed integration"
-    ],
-    "acceptance": [
-      "Continuous six-state material, no fabricated physical values",
-      "Thermal Residue across sculpture and print",
-      "Responsive recomposition and static readout",
-      "Rendered QA at six widths and scroll/keyboard/reduced-motion checks"
+      "DESIGN_DECISIONS.md"
     ]
-  },
-  "visual": {
-    "directionId": "cullet",
-    "existingIdentity": "Organic material transformation",
-    "priorDirectionId": "cullet",
-    "rationale": "LMEP corrective reconstruction: make the material structure the page, instead of an isolated Canvas demo; continuous world across six acts, darker oxidized thermal material, original graphic applications.",
-    "changeAuthorization": "Owner approved LMEP, then explicitly instructed delete everything in Cullet and rebuild from zero.",
-    "designContract": "",
-    "conceptMap": []
-  },
-  "skills": [
-    {
-      "name": "lazarus-execution",
-      "role": "orchestration",
-      "status": "manual",
-      "reason": "orchestration for scoped visual revision",
-      "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route",
-      "actions": [
-        {
-          "kind": "read",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        }
-      ]
-    },
-    {
-      "name": "manual-engineering",
-      "role": "engineering",
-      "status": "manual",
-      "reason": "Improve separation and chromatic legibility of the contour demonstration and make the printed work feel like an exhibition.",
-      "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route",
-      "actions": [
-        {
-          "kind": "read",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        }
-      ]
-    },
-    {
-      "name": "manual-verification",
-      "role": "verification",
-      "status": "manual",
-      "reason": "verification for scoped visual revision",
-      "basis": "Live baseline observed in cloud browser; actual new-source verification pending",
-      "actions": [
-        {
-          "kind": "read",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        }
-      ]
-    },
-    {
-      "name": "github",
-      "role": "repository",
-      "status": "loaded",
-      "reason": "repository for scoped visual revision",
-      "basis": "GitHub connector fetched target branch/tree and source",
-      "actions": [
-        {
-          "kind": "read",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        },
-        {
-          "kind": "repo-write",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet",
-          "authorization": "Owner approved implementation directly on GitHub and non-forced main update; existing automatic deployment may follow."
-        }
-      ]
-    },
-    {
-      "name": "lazarus-anti-generic",
-      "role": "visual-review",
-      "status": "manual",
-      "reason": "visual-review for scoped visual revision",
-      "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route",
-      "actions": [
-        {
-          "kind": "read",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        }
-      ]
-    },
-    {
-      "name": "lazarus-mobile-integrity",
-      "role": "mobile",
-      "status": "manual",
-      "reason": "mobile for scoped visual revision",
-      "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route",
-      "actions": [
-        {
-          "kind": "read",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        }
-      ]
-    },
-    {
-      "name": "lazarus-type-director",
-      "role": "typography",
-      "status": "manual",
-      "reason": "Owner-approved visual reconstruction",
-      "basis": "Pinned specialist guidance and source inspected; manual single-worker route",
-      "actions": [
-        {
-          "kind": "read",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        }
-      ]
-    },
-    {
-      "name": "lazarus-voice-director",
-      "role": "voice",
-      "status": "manual",
-      "reason": "Owner-approved visual reconstruction",
-      "basis": "Pinned specialist guidance and source inspected; manual single-worker route",
-      "actions": [
-        {
-          "kind": "read",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        }
-      ]
-    },
-    {
-      "name": "lazarus-reference-atlas",
-      "role": "reference",
-      "status": "manual",
-      "reason": "Owner-approved visual reconstruction",
-      "basis": "Pinned specialist guidance and source inspected; manual single-worker route",
-      "actions": [
-        {
-          "kind": "read",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        }
-      ]
-    },
-    {
-      "name": "lazarus-scroll-director",
-      "role": "scroll",
-      "status": "manual",
-      "reason": "Owner-approved visual reconstruction",
-      "basis": "Pinned specialist guidance and source inspected; manual single-worker route",
-      "actions": [
-        {
-          "kind": "read",
-          "target": "AzrielChoerulHakim/LAZARUS_Cullet"
-        }
-      ]
-    }
-  ],
-  "delivery": {
-    "mode": "direct-main",
-    "authorization": "Owner approved implementation directly on GitHub and non-forced main update; existing automatic deployment may follow."
-  },
-  "qa": {
-    "commit": "",
-    "environment": "Connector source delivery; node syntax checked, live render pending",
-    "checks": [],
-    "limitations": [
-      "No local Chromium executable or complete local OS checkout in prior turn; formal plan/release validator and six-width QA not yet run."
-    ]
-  },
-  "engineering": {
-    "version": 1,
-    "risks": [
-      {
-        "risk": "Material may overpower text, rendering may fail on narrow screens",
-        "mitigation": "Separate semantic text and visual fields, CSS fallback, native scrolling and explicit controls."
-      }
-    ],
-    "rollback": {
-      "sourceCommit": "b0ba50a2f4d482156e769f525a07653d4d2abddb",
-      "procedure": "Revert this corrective reconstruction with a new commit if necessary.",
-      "trigger": "Core visual or interaction regression",
-      "dataRecovery": "Static site; no data mutation."
-    },
-    "regression": {
-      "mode": "manual-observation",
-      "reason": "Check live continuous material scene, native stage controls and gallery/choose links.",
-      "evidence": ""
-    },
-    "commands": [],
-    "security": {
-      "notes": "No dependency, credential, API or data changes. Existing external font and credited image retained.",
-      "evidence": ""
-    },
-    "deployment": null
   },
   "agency": {
     "version": 1,
-    "mode": "single-agent",
-    "assignments": [
-      {
-        "role": "orchestration",
-        "agent": "agency-orchestrator",
-        "provider": "lazarus-execution",
-        "worker": "root",
-        "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route"
-      },
-      {
-        "role": "engineering",
-        "agent": "minimal-change-engineer",
-        "provider": "manual-engineering",
-        "worker": "root",
-        "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route"
-      },
-      {
-        "role": "verification",
-        "agent": "reality-checker",
-        "provider": "manual-verification",
-        "worker": "root",
-        "basis": "Live baseline observed in cloud browser; actual new-source verification pending"
-      },
-      {
-        "role": "repository",
-        "agent": "agency-orchestrator",
-        "provider": "github",
-        "worker": "root",
-        "basis": "GitHub connector fetched target branch/tree and source"
-      },
-      {
-        "role": "visual-review",
-        "agent": "anti-generic-reviewer",
-        "provider": "lazarus-anti-generic",
-        "worker": "root",
-        "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route"
-      },
-      {
-        "role": "mobile",
-        "agent": "mobile-integrity-auditor",
-        "provider": "lazarus-mobile-integrity",
-        "worker": "root",
-        "basis": "Pinned OS instructions and actual Cullet source inspected; single-worker manual route"
-      },
-      {
-        "role": "typography",
-        "agent": "typography-director",
-        "provider": "lazarus-type-director",
-        "worker": "root",
-        "basis": "Pinned specialist guidance and source inspected; manual single-worker route"
-      },
-      {
-        "role": "voice",
-        "agent": "voice-director",
-        "provider": "lazarus-voice-director",
-        "worker": "root",
-        "basis": "Pinned specialist guidance and source inspected; manual single-worker route"
-      },
-      {
-        "role": "reference",
-        "agent": "reference-engineer",
-        "provider": "lazarus-reference-atlas",
-        "worker": "root",
-        "basis": "Pinned specialist guidance and source inspected; manual single-worker route"
-      },
-      {
-        "role": "scroll",
-        "agent": "scroll-director",
-        "provider": "lazarus-scroll-director",
-        "worker": "root",
-        "basis": "Pinned specialist guidance and source inspected; manual single-worker route"
-      }
-    ],
-    "handoffs": [],
-    "review": null
-  }
+    "mode": "single-agent"
+  },
+  "delivery": "direct main",
+  "verification": "build.mjs and check.mjs on Vercel; full checkout release gate pending",
+  "rollback": "336c6be528ca245ea17a852c93e87f394f7b9ecc"
 }

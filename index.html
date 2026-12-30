@@ -1,104 +1,61 @@
 <!doctype html>
-<html lang="id" data-release="cullet-fractured-continuity-r2">
+<html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1c2020"><meta name="description" content="Cullet — studi visual tentang bentuk, fragmentasi dan kesinambungan.">
-<title>Cullet — Fractured Continuity | Lazarus Dev</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%2328221e' d='M0 0h48v48H0z'/%3E%3Cpath fill='%23d5c4ad' d='M9 9l28 3 4 23-23 7-10-11z'/%3E%3Cpath fill='%23a34d32' d='M22 10l-4 17 15 12 4-4-13-10 4-14z'/%3E%3C/svg%3E">
-<style>:root{--carbon:#191c1b;--ash:#ded8ca;--oxide:#b44c2f;--copper:#df8355;--muted:#b4b6ad;--paper:#c7c3b2;--ink:#1a201e;--g:clamp(1.15rem,4.5vw,5rem);--title:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--body:"Barlow",Arial,sans-serif;color-scheme:dark}
-*{box-sizing:border-box}html{background:var(--carbon);color:var(--ash);scroll-behavior:auto}body{margin:0;font:400 1.0625rem/1.55 var(--body);overflow-x:clip}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--title);font-weight:600;line-height:.86;letter-spacing:-.025em;overflow-wrap:anywhere}a{color:inherit;text-underline-offset:5px}a:hover{color:#f1a67c}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #f6a478;outline-offset:5px}::selection{background:#d97b52;color:#121815}[hidden]{display:none!important}.skip{position:absolute;z-index:10;top:0;left:1rem;transform:translateY(-150%);background:var(--ash);color:var(--ink);padding:.8rem}.skip:focus{transform:none}
-.mast{position:absolute;z-index:4;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:1rem var(--g);mix-blend-mode:normal}.mark{font:700 1.65rem/1 var(--title);letter-spacing:.08em;text-decoration:none}.mark span{color:var(--copper)}nav{display:flex;flex-wrap:wrap;gap:0 1.6rem}nav a{min-height:44px;display:flex;align-items:center;font-size:.9rem;text-decoration:none}.embedded .return,.embedded .choose,.embedded .end{display:none}
-.journey{position:relative;isolation:isolate;background:#191c1b}.world{display:none}.chapter{position:relative;min-height:80svh;display:grid;align-items:center;padding:clamp(3rem,7vw,7rem) var(--g);isolation:isolate}.chapter h2{font-size:clamp(3rem,8.4vw,9.5rem);margin-bottom:1.2rem;max-width:10ch}.copy{position:relative;z-index:2;max-width:24rem;min-width:0}.copy p{max-width:32ch;color:#d1d0c4;font-size:clamp(1.03rem,1.4vw,1.22rem)}.opening{min-height:100svh;align-items:end;padding-top:6.5rem;padding-bottom:clamp(2rem,5vw,4.5rem)}.opening .copy{max-width:none;width:100%;display:grid;align-content:end;gap:1.3rem}.opening h1{font-size:clamp(4.8rem,14.4vw,15.3rem);line-height:.77;letter-spacing:-.038em;max-width:11ch;position:relative}.opening h1 span{color:#db875c}.opening .lede{max-width:26ch;color:var(--ash);font-size:clamp(1.13rem,1.6vw,1.45rem)}.opening .explore{display:flex;width:fit-content;align-items:center;gap:1.1rem;min-height:44px;border-bottom:1px solid var(--copper);text-decoration:none;font-weight:600}.opening .explore span{color:var(--copper)}.opening .scene-identity{color:#d7d7c9;font-size:.94rem;font-weight:600}.chapter .still{display:block;position:relative;aspect-ratio:1.3;overflow:hidden;isolation:isolate;min-width:0}.still canvas{position:absolute;inset:0;width:100%;height:100%}.still:not(.ready):before{content:"";position:absolute;left:10%;top:10%;width:80%;height:80%;background:linear-gradient(125deg,#34433e,#6e5646 52%,#a84f32 53%,#2f3430 63%);clip-path:polygon(2% 43%,15% 15%,40% 3%,61% 7%,94% 22%,98% 65%,73% 87%,31% 100%,7% 71%)}.still.ready:before{display:none}.chapter:not(.opening){grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(1rem,6vw,8rem)}.chapter:nth-of-type(3n){grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.chapter:nth-of-type(3n) .copy{grid-column:2;grid-row:1}.chapter:nth-of-type(3n) .still{grid-column:1;grid-row:1}.chapter .stage-word{font-size:.95rem;color:var(--copper);margin-bottom:.8rem;font-weight:600}.pressure .copy{align-self:start;margin-top:8vh}.fracture .copy{align-self:end;margin-bottom:9vh}.displacement .copy{align-self:start;margin-top:10vh}.reconstitution .copy{align-self:end;margin-bottom:9vh}.residue .copy{align-self:center}.residue .copy h2{color:#f1e6d1}.chapter .copy{min-width:0}.chapter:not(.opening) .still{align-self:center}.opening .still{position:absolute;inset:7% 0 16% 24%;z-index:-1;aspect-ratio:auto}
-@media(min-width:900px) and (min-height:680px) and (prefers-reduced-motion:no-preference){.immersive .world{display:block;position:sticky;top:0;height:100svh;margin-bottom:-100svh;z-index:0;pointer-events:none;overflow:hidden}.world canvas{display:block;width:100%;height:100%}.immersive .chapter .still{display:none}.immersive .chapter{grid-template-columns:minmax(0,1fr)!important;gap:0;min-height:89svh;pointer-events:none}.immersive .chapter .copy{grid-column:1!important;grid-row:1!important;pointer-events:auto}.immersive .opening{min-height:100svh}.immersive .opening .copy{width:62%;align-self:end}.immersive .pressure .copy,.immersive .displacement .copy{justify-self:start;width:26vw}.immersive .fracture .copy,.immersive .reconstitution .copy{justify-self:end;width:27vw}.immersive .residue .copy{justify-self:start;width:29vw}.immersive .opening h1{font-size:clamp(4.5rem,12vw,13rem)}.immersive .chapter:not(.opening) h2{font-size:clamp(3.3rem,6.8vw,7rem)}}
-.controls-wrap{position:relative;background:#222724;border-top:1px solid #70797066;padding:clamp(2rem,4vw,4.5rem) var(--g);display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);align-items:center;gap:clamp(1.5rem,5vw,6rem)}.controls-wrap h2{font-size:clamp(2.5rem,5vw,4.8rem);margin-bottom:.75rem}.controls-wrap p{max-width:33ch;color:var(--muted)}.manual-stage{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);align-items:center;gap:1.4rem}.manual-stage .still{position:relative;aspect-ratio:1.1}.control-label{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:600}.control-label output{font-variant-numeric:tabular-nums;color:#efb18c}.control-field input{display:block;width:100%;height:44px;accent-color:var(--copper);margin:0}.state-title{font:600 1.8rem/1 var(--title);margin-bottom:.45rem}.state-desc{font-size:.95rem;margin-bottom:.8rem}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 .65rem}.steps button{background:none;color:var(--muted);padding:.55rem 0;min-height:44px;text-align:left;border:0;border-top:1px solid #a4b0a566;overflow-wrap:anywhere;font-size:.9rem}.steps button[aria-pressed=true]{border-color:var(--copper);color:#fac19c;font-weight:700}.note{font-size:.83rem;margin-top:.7rem}
-.application{position:relative;overflow:hidden;background:#bfc2b3;color:var(--ink);padding:clamp(3rem,8vw,8rem) var(--g);clip-path:polygon(0 1.5%,60% 0,100% 2.5%,100% 98%,40% 100%,0 98%);margin: -1px 0}.application h2{font-size:clamp(3.65rem,10vw,11rem);max-width:10ch;margin-bottom:2rem}.application-intro{font-size:1.14rem;max-width:28ch;margin:0 0 3rem auto}.plate-run{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(1.5rem,4vw,5rem) 0;align-items:start}.plate{position:relative;min-width:0}.plate-a{grid-column:1/8;grid-row:1/3;transform:rotate(-2deg);transform-origin:bottom right}.plate-b{grid-column:7/13;grid-row:2/4;transform:rotate(2deg);transform-origin:top left}.plate-c{grid-column:3/12;grid-row:4;transform:rotate(-1.3deg);margin-top:2rem}.plate-visual{position:relative;isolation:isolate;aspect-ratio:4/5;background:#202724;color:#efc5a4;overflow:hidden;display:flex;align-items:start}.plate-visual canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.plate-visual strong{font:700 clamp(2rem,6vw,7rem)/.75 var(--title);letter-spacing:-.035em;padding:7%;max-width:100%;overflow-wrap:anywhere}.plate-b .plate-visual{aspect-ratio:1.15;background:#b64f33;color:#fff0d1;align-items:end}.plate-b .plate-visual strong{font-size:clamp(2.3rem,6vw,6.1rem)}.plate-c .plate-visual{aspect-ratio:2.4;background:#303b36;color:#f1e2c7;align-items:end;justify-content:end}.plate figcaption{font-size:.9rem;padding:.8rem 0;line-height:1.4}.plate figcaption strong{display:block}.final{background:#191c1b;padding:clamp(3rem,10vw,9rem) var(--g);display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end}.final h2{font-size:clamp(3.4rem,10vw,10rem);max-width:10ch}.final p{color:var(--muted);max-width:37ch;margin-bottom:1.2rem}.choose{display:inline-flex;align-items:center;gap:2rem;border:1px solid #d19a7d;color:#f5c8a9;padding:1rem 1.2rem;min-height:48px;text-decoration:none;font-weight:600}.choose:hover{background:#c0744c;color:#171b18}.end{border-top:1px solid #88928566;padding:1.25rem var(--g);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
-@media(max-width:899px),(max-height:679px){.mast{position:relative;align-items:flex-start}.opening{min-height:0;padding-top:2rem;padding-bottom:2rem;gap:1rem;display:flex;flex-direction:column;align-items:stretch}.opening .copy{display:block}.opening .copy h1{font-size:clamp(3.8rem,14vw,7rem);margin:.7rem 0 1rem}.opening .explore{margin-top:1rem}.opening .still{position:relative;inset:auto;z-index:0;aspect-ratio:1.12;margin:-1rem calc(-1*var(--g)) 0;order:2}.chapter:not(.opening){min-height:0;display:flex;flex-direction:column;gap:1rem;align-items:stretch;padding-block:2.4rem}.chapter:nth-of-type(even) .still{width:100%;align-self:end}.chapter .copy{margin:0;align-self:stretch}.chapter h2{font-size:clamp(3rem,12vw,6.8rem)}.chapter:not(.opening) .still{margin-inline:calc(-.6 * var(--g));aspect-ratio:1.4;order:2}.chapter .copy p{max-width:36ch}.controls-wrap,.manual-stage{grid-template-columns:1fr}.manual-stage .still{max-width:420px;width:100%;justify-self:center}.application h2{font-size:clamp(3rem,13vw,7rem)}.plate-run{grid-template-columns:repeat(6,minmax(0,1fr));gap:1.2rem 0}.plate-a{grid-column:1/6;grid-row:1}.plate-b{grid-column:2/7;grid-row:2;margin-top:-1rem}.plate-c{grid-column:1/7;grid-row:3;margin-top:0}.plate-visual strong{font-size:clamp(2.4rem,11vw,5.6rem)}.plate-b .plate-visual strong{font-size:clamp(2.5rem,10vw,5rem)}.application-intro{margin:0 0 2rem}.final{grid-template-columns:1fr;align-items:start}.final h2{font-size:clamp(3.6rem,14vw,7rem)}}
-@media(max-width:450px){.mast{flex-wrap:wrap}.mast nav{gap:0 .85rem}.mast nav a{font-size:.85rem}.opening .copy h1{font-size:clamp(3.4rem,15vw,5rem)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.end{flex-direction:column}.plate-c .plate-visual{aspect-ratio:1.6}}
-@media(prefers-reduced-motion:reduce){.world{display:none!important}.chapter .still{display:block!important}.chapter{min-height:0!important}}
-</style></head><body>
-<a class="skip" href="#main">Lewati navigasi</a><header class="mast"><a class="mark" href="#main" aria-label="Cullet, awal halaman">CULLET<span>.</span></a><nav aria-label="Navigasi utama"><a href="#transformasi">Transformasi</a><a href="#aplikasi">Aplikasi</a><a class="return" href="https://lazarusdev.vercel.app/#desain">Kembali ke galeri</a></nav></header>
-<main id="main"><div class="journey" id="journey"><div class="world" aria-hidden="true"><canvas id="world"></canvas></div>
-<section class="chapter opening" id="awal" data-beat="0"><div class="still" aria-hidden="true"><canvas data-still="0"></canvas></div><div class="copy"><p class="scene-identity">Cullet · Studi material</p><h1>Fractured<br>continuity<span>.</span></h1><p class="lede">Bentuk boleh terpecah. Hubungan di antara pecahannya tetap tinggal.</p><a class="explore" href="#transformasi">Mulai transformasi <span aria-hidden="true">↓</span></a></div></section>
-<section class="chapter pressure" id="transformasi" data-beat="1"><div class="copy"><p class="stage-word">Tekanan</p><h2>Retak dimulai dari dalam.</h2><p>Jejak bidang terbuka ketika massa mengalami perubahan.</p></div><div class="still" aria-hidden="true"><canvas data-still="1"></canvas></div></section>
-<section class="chapter fracture" data-beat="2"><div class="copy"><p class="stage-word">Fragmentasi</p><h2>Ruang lahir dari retakan.</h2><p>Yang sebelumnya satu menjadi beberapa bidang. Tepi baru menyimpan bekas bentuk asal.</p></div><div class="still" aria-hidden="true"><canvas data-still="2"></canvas></div></section>
-<section class="chapter displacement" data-beat="3"><div class="copy"><p class="stage-word">Pergeseran</p><h2>Terpisah, belum terputus.</h2><p>Jarak, skala dan orientasi berubah. Setiap fragmen masih memiliki ingatan material.</p></div><div class="still" aria-hidden="true"><canvas data-still="3"></canvas></div></section>
-<section class="chapter reconstitution" data-beat="4"><div class="copy"><p class="stage-word">Rekonstruksi</p><h2>Bentuk menemukan hubungan baru.</h2><p>Fragmen membangun struktur yang berbeda tanpa menghapus jejaknya.</p></div><div class="still" aria-hidden="true"><canvas data-still="4"></canvas></div></section>
-<section class="chapter residue" data-beat="5"><div class="copy"><p class="stage-word">Residu</p><h2>Tak pernah kembali sama.</h2><p>Yang tersisa bukan bentuk awal, melainkan kemungkinan baru.</p></div><div class="still" aria-hidden="true"><canvas data-still="5"></canvas></div></section>
-</div>
-<section class="controls-wrap" id="eksplorasi"><div><h2>Ubah sendiri.</h2><p>Jelajahi enam kondisi material secara manual. Ini adalah eksperimen grafis, bukan simulasi fisik.</p></div><div class="manual-stage"><div class="still"><canvas id="manual-art" aria-hidden="true"></canvas></div><div class="control-field" hidden><h3 class="state-title" id="state-title">Monolit</h3><p class="state-desc" id="state-copy">Massa utuh dengan jejak bidang internal.</p><label class="control-label" for="process-range">Progres ilustrasi <output id="percent" for="process-range">0%</output></label><input type="range" id="process-range" min="0" max="100" value="0"><div class="steps" role="group" aria-label="Pilih kondisi material"><button type="button" data-state="0" aria-pressed="true">Monolit</button><button type="button" data-state="1" aria-pressed="false">Tekanan</button><button type="button" data-state="2" aria-pressed="false">Retak</button><button type="button" data-state="3" aria-pressed="false">Pergeseran</button><button type="button" data-state="4" aria-pressed="false">Susun ulang</button><button type="button" data-state="5" aria-pressed="false">Residu</button></div><p class="note">Posisi ilustrasi, bukan pengukuran suhu.</p></div></div></section>
-<section class="application" id="aplikasi"><h2>Retakan menjadi komposisi.</h2><p class="application-intro">Satu geometri, tiga interpretasi pada bidang cetak.</p><div class="plate-run"><figure class="plate plate-a"><div class="plate-visual"><canvas data-print="0" aria-hidden="true"></canvas><strong>RETAK<br>RUANG</strong></div><figcaption><strong>Retak Ruang</strong>Poster / bidang negatif</figcaption></figure><figure class="plate plate-b"><div class="plate-visual"><canvas data-print="1" aria-hidden="true"></canvas><strong>SISA<br>BENTUK.</strong></div><figcaption><strong>Sisa Bentuk</strong>Sampul / susunan yang bergeser</figcaption></figure><figure class="plate plate-c"><div class="plate-visual"><canvas data-print="2" aria-hidden="true"></canvas><strong>SELA.</strong></div><figcaption><strong>Sela</strong>Pola / ritme fragmentasi</figcaption></figure></div></section>
-<section class="final"><h2>Setiap bentuk punya sejarah.</h2><div><p>Cullet adalah arah desain eksperimental Lazarus Dev tentang fragmentasi, kesinambungan dan transformasi material.</p><a class="choose" href="https://lazarusdev.vercel.app/layanan.html?design=cullet#pesan">Gunakan desain ini <span aria-hidden="true">↗</span></a></div></section></main>
-<footer class="end"><a href="https://lazarusdev.vercel.app/#desain">Lazarus Dev / Galeri desain</a><span>Cullet — Fractured Continuity</span><a href="#main">Kembali ke awal</a></footer><script>
-(() => {
-"use strict";
-const $=s=>document.querySelector(s),root=document.documentElement;
-if(window.parent!==window&&new URLSearchParams(location.search).get("embed")==="1")root.classList.add("embedded");
-const clamp=x=>Math.max(0,Math.min(1,x)),mix=(a,b,t)=>a+(b-a)*t,ease=t=>t*t*(3-2*t);
-const hash=(x,y)=>{let n=Math.imul(x|0,374761393)+Math.imul(y|0,668265263);n=Math.imul(n^(n>>>13),1274126177);return ((n^(n>>>16))>>>0)/4294967295};
-function noise(x,y){const ix=Math.floor(x),iy=Math.floor(y),u=ease(x-ix),v=ease(y-iy);return mix(mix(hash(ix,iy),hash(ix+1,iy),u),mix(hash(ix,iy+1),hash(ix+1,iy+1),u),v)}
-// Irregular, elongated slab; shared polygon boundaries are chipped with a symmetric edge recipe.
-const shell=[[-1.04,-.35],[-.93,-.66],[-.64,-.86],[-.35,-.78],[-.16,-.91],[.23,-.79],[.58,-.68],[.84,-.43],[1.10,-.03],[.87,.19],[.78,.45],[.42,.63],[.06,.73],[-.29,.61],[-.62,.77],[-.92,.38],[-1.13,.09]];
-const seeds=[[-.77,-.41],[-.30,-.50],[.29,-.53],[.64,-.04],[-.57,.16],[-.04,.02],[.12,.47],[-.49,.58],[.77,.24]];
-function partition(poly,a,b){
- const out=[],nx=b[0]-a[0],ny=b[1]-a[1],k=(b[0]**2+b[1]**2-a[0]**2-a[1]**2)/2,D=p=>p[0]*nx+p[1]*ny-k;
- for(let i=0;i<poly.length;i++){const p=poly[i],q=poly[(i+1)%poly.length],d=D(p),f=D(q);if(d<=1e-8)out.push(p);if((d<0&&f>0)||(d>0&&f<0)){const t=d/(d-f);out.push([mix(p[0],q[0],t),mix(p[1],q[1],t)])}}return out
-}
-function chipped(poly){const result=[];for(let i=0;i<poly.length;i++){const p=poly[i],q=poly[(i+1)%poly.length],dx=q[0]-p[0],dy=q[1]-p[1],len=Math.hypot(dx,dy);if(len<1e-5)continue;const n=Math.max(2,Math.ceil(len*26)),flip=p[0]>q[0]||(Math.abs(p[0]-q[0])<1e-7&&p[1]>q[1]);for(let j=0;j<n;j++){const t=j/n,baseX=mix(p[0],q[0],t),baseY=mix(p[1],q[1],t),factor=j===0?0:1,amp=(noise(baseX*95+9,baseY*95+4)-.5)*Math.min(.043,len*.17)*factor*(flip?-1:1);result.push([baseX-dy/len*amp,baseY+dx/len*amp])}}return result}
-const cells=seeds.map((seed,id)=>{let points=shell;seeds.forEach((other,j)=>{if(id!==j)points=partition(points,seed,other)});return {id,seed,points:chipped(points)}});
-const path=(c,p)=>{c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath()};
-// Nine small material maps with mottled mineral deposits, layered striation and pitting.
-// Deterministic; no external images, texture remains anchored to its fragment.
-const maps=cells.map(({id})=>{const cv=document.createElement("canvas");cv.width=cv.height=300;const c=cv.getContext("2d");if(!c)return null;const img=c.createImageData(300,300);for(let y=0;y<300;y++)for(let x=0;x<300;x++){const i=(y*300+x)*4,xx=x+id*193,yy=y+id*77,coarse=noise(xx/56,yy/56),mottle=noise(xx/16,yy/18),grain=hash(xx,yy),strata=noise((xx+yy*.7)/25,yy/4),pit=noise(xx/2.8,yy/3.3),oxide=clamp((coarse*.62+mottle*.38-.47)*3.4),dust=clamp((strata-.61)*2.8),light=(coarse-.5)*31+(mottle-.5)*29+(grain-.5)*21+(strata-.5)*16-(pit>.79?28:0);const base=[42+id%3*8,52+id%3*5,48+id%2*6],rust=[141+id%3*13,64+id%2*9,37];for(let q=0;q<3;q++)img.data[i+q]=Math.max(0,Math.min(255,mix(base[q],rust[q],oxide*.84)+light+dust*(q===0?52:q===1?42:29)));img.data[i+3]=255}c.putImageData(img,0,0);return cv});
-const stages=[
-{gap:.008,twist:0,sx:1,sy:1,reform:0,heat:.15},
-{gap:.023,twist:.025,sx:.91,sy:1.08,reform:0,heat:.35},
-{gap:.12,twist:.08,sx:.95,sy:1,reform:0,heat:.65},
-{gap:.40,twist:.32,sx:1,sy:1.04,reform:.08,heat:1},
-{gap:.20,twist:.16,sx:1.02,sy:.87,reform:.60,heat:.76},
-{gap:.04,twist:.12,sx:1.04,sy:.82,reform:1,heat:.48}];
-const views=[{x:.76,y:.42,s:.58,r:-.43},{x:.70,y:.54,s:.43,r:-.20},{x:.31,y:.52,s:.43,r:.12},{x:.73,y:.47,s:.39,r:-.35},{x:.29,y:.52,s:.42,r:.35},{x:.72,y:.49,s:.42,r:.14}];
-function between(data,p){const f=clamp(p)*5,i=Math.min(4,Math.floor(f)),t=ease(f-i),a=data[i],b=data[i+1];return Object.fromEntries(Object.keys(a).map(k=>[k,mix(a[k],b[k],t)]))}
-function render(c,w,h,p,opts={}){
- const q=between(stages,p),s=Math.min(w,h)*(opts.s??.37),cx=w*(opts.x??.50),cy=h*(opts.y??.5);
- c.save();c.translate(cx,cy);c.rotate(opts.r??-.28);
- // Offset, broad contact shadow supplies mass without a glowing halo.
- c.save();c.scale(1,.27);const shade=c.createRadialGradient(.16*s,2*s,.07*s,.16*s,2*s,s*1.15);shade.addColorStop(0,"rgba(6,10,8,.65)");shade.addColorStop(1,"rgba(6,10,8,0)");c.fillStyle=shade;c.fillRect(-1.5*s,0,3*s,3.5*s);c.restore();
- const parts=cells.map(({id,seed,points})=>{const a=q.twist*((id%2?1:-1)*(.68+(id%4)*.17)),co=Math.cos(a),si=Math.sin(a);const rx=(id%3-1)*q.reform*.17,ry=(id%2-.5)*q.reform*.24;const ox=(seed[0]*q.gap+rx)*s,oy=(seed[1]*q.gap+ry)*s;return{id,seed,ox,oy,poly:points.map(([x,y])=>{const dx=(x-seed[0])*.994,dy=(y-seed[1])*.994;return[(seed[0]+dx*co-dy*si)*s*q.sx+ox,(seed[1]+dx*si+dy*co)*s*q.sy+oy]})}}).sort((a,b)=>a.seed[1]-b.seed[1]);
- for(const {id,poly,ox,oy,seed} of parts){
-  const thickness=s*(.075+(id%4)*.021),dx=thickness*.63,dy=thickness*.88;
-  const lower=poly.map(([x,y])=>[x+dx,y+dy]);
-  path(c,lower);c.fillStyle="#251e19";c.fill();
-  for(let j=0;j<poly.length;j++){const a=poly[j],b=poly[(j+1)%poly.length],u=lower[j],v=lower[(j+1)%poly.length];const edge=[a,b,v,u];path(c,edge);const l=c.createLinearGradient(a[0],a[1],u[0],u[1]),bright=hash(id*43,j+4),k=q.heat*.6+bright*.4;l.addColorStop(0,k>.50?"#b76b46":"#68554a");l.addColorStop(.4,k>.65?"#86412c":"#493b31");l.addColorStop(1,"#211b17");c.fillStyle=l;c.fill();if(j%3===0){c.strokeStyle="rgba(26,21,18,.32)";c.lineWidth=Math.max(.3,s*.0012);c.stroke()}}
-  c.save();path(c,poly);c.clip();const map=maps[id];if(map){const mx=(seed[0]*q.sx*s+ox)-s*.67,my=(seed[1]*q.sy*s+oy)-s*.67;c.drawImage(map,mx,my,s*1.34,s*1.34)}
-  else{c.fillStyle="#4e5041";c.fillRect(-s*2,-s*2,s*4,s*4)}
-  const l=c.createLinearGradient(-s*.8,-s*.86,s*.8,s*.7);l.addColorStop(0,"rgba(220,215,180,.27)");l.addColorStop(.42,"rgba(177,161,137,.05)");l.addColorStop(1,"rgba(6,13,10,.48)");c.fillStyle=l;c.fillRect(-s*2,-s*2,s*4,s*4);
-  // Broken abrasion lines inside each fragment (not triangular low-poly shading).
-  for(let j=0;j<16;j++){const cx=(seed[0]*q.sx+hash(id*23,j)*.55-.27)*s+ox,cy=(seed[1]*q.sy+hash(id*13,j+70)*.55-.27)*s+oy,len=s*(.025+hash(id,j+80)*.10);c.strokeStyle=j%4===0?"rgba(219,183,132,.22)":"rgba(9,15,11,.22)";c.lineWidth=Math.max(.45,s*.0014);c.beginPath();c.moveTo(cx,cy);c.lineTo(cx+len*.77,cy-len*.30);c.lineTo(cx+len,cy-len*.26);c.stroke()}
-  c.restore();path(c,poly);c.strokeStyle="rgba(11,15,12,.62)";c.lineWidth=Math.max(.55,s*.0022);c.stroke();
-  for(let j=0;j<poly.length;j++){const a=poly[j],b=poly[(j+1)%poly.length];if(b[0]>a[0]){c.beginPath();c.moveTo(a[0],a[1]);c.lineTo(b[0],b[1]);c.strokeStyle="rgba(224,189,142,.34)";c.lineWidth=Math.max(.5,s*.0018);c.stroke()}}
- }c.restore();
-}
-function size(canvas){const r=canvas.getBoundingClientRect();if(r.width<2||r.height<2)return null;const d=Math.min(devicePixelRatio||1,1.5,1540/Math.max(r.width,r.height)),w=Math.round(r.width*d),h=Math.round(r.height*d);if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}return[w,h]}
-function paint(canvas,p,opts={},world=false){const sz=size(canvas),ctx=canvas.getContext("2d");if(!sz||!ctx)return false;const [w,h]=sz;ctx.clearRect(0,0,w,h);
- if(world){const v=between(views,p),x=w*v.x,y=h*v.y,g=ctx.createRadialGradient(x,y,0,x,y,Math.max(w,h)*.72);g.addColorStop(0,"#343a33");g.addColorStop(.42,"#252c27");g.addColorStop(1,"#191c1b");ctx.fillStyle=g;ctx.fillRect(0,0,w,h);opts=v}
- render(ctx,w,h,p,opts);canvas.parentElement.classList.add("ready");canvas.dataset.artReady="true";return true}
-const world=$("#world"),journey=$("#journey"),chapters=[...document.querySelectorAll("[data-beat]")],still=[...document.querySelectorAll("[data-still]")],reduced=matchMedia("(prefers-reduced-motion:reduce)"),wide=matchMedia("(min-width:900px) and (min-height:680px)"),range=$("#process-range"),manualCanvas=$("#manual-art"),buttons=[...document.querySelectorAll("[data-state]")],name=["Monolit","Tekanan","Retak","Pergeseran","Susun ulang","Residu"],desc=["Massa utuh dengan jejak bidang internal.","Kontur menyempit dan sambungan terbuka.","Bidang material terpisah.","Jarak membentuk ruang baru.","Fragmen tersusun dalam hubungan baru.","Jejak perubahan tetap tinggal."];
-let frame=0,dirty=true,p=0,manual=0,overrideAt=null,previous=-1,lastMode=false;
-function drawPrints(){document.querySelectorAll("[data-print]").forEach((cv)=>{const n=+cv.dataset.print;if(n===0)paint(cv,.6,{s:.51,x:.64,y:.67,r:.35});if(n===1)paint(cv,.85,{s:.46,x:.57,y:.32,r:-.65});if(n===2){const sz=size(cv),ctx=cv.getContext("2d");if(!sz||!ctx)return;ctx.clearRect(0,0,...sz);for(let i=0;i<4;i++)render(ctx,...sz,.48,{s:.29,x:.14+i*.28,y:.50+(i%2-.5)*.25,r:i*.48});cv.dataset.artReady="true"}})}
-function state(t,redraw=true){manual=clamp(t);const i=Math.round(manual*5),n=Math.round(manual*100);range.value=String(n);$("#percent").value=n+"%";$("#state-title").textContent=name[i];$("#state-copy").textContent=desc[i];buttons.forEach((b,j)=>b.setAttribute("aria-pressed",String(j===i)));if(redraw)paint(manualCanvas,manual,{s:.36,r:-.23})}
-function readProgress(){const top=chapters.map(el=>el.getBoundingClientRect().top),pos=innerHeight*.15;for(let i=0;i<5;i++){if(pos<top[i+1])return clamp((i+clamp((pos-top[i])/Math.max(1,top[i+1]-top[i])))/5)}return 1}
-function visible(el){const r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0}
-function update(){frame=0;if(document.hidden)return;const immersive=wide.matches&&!reduced.matches&&!!world.getContext("2d");root.classList.toggle("immersive",immersive);if(immersive!==lastMode){dirty=true;lastMode=immersive}
- p=readProgress();if(immersive&&visible(journey)&&(dirty||Math.abs(previous-p)>.0009)){if(paint(world,p,{},true))previous=p}if(!immersive&&dirty){still.forEach((cv,i)=>paint(cv,i/5,{s:i===0?.48:.39,x:i%2?.56:.48,y:.49,r:views[i].r}))}
- if(dirty){drawPrints();paint(manualCanvas,manual,{s:.36,r:-.23});dirty=false}
- // The scrubber is an intentional override of the same scene state, not a second animation clock.
- if(overrideAt===null&&!reduced.matches){state(p,visible(manualCanvas))}
-}
-function schedule(){if(!frame)frame=requestAnimationFrame(update)}function change(t){overrideAt=scrollY;state(t,true)}
-if(manualCanvas.getContext("2d")){$(".control-field").hidden=false;range.addEventListener("input",()=>change(+range.value/100));buttons.forEach((b,i)=>b.addEventListener("click",()=>change(i/5)));}
-addEventListener("scroll",()=>{if(overrideAt!==null&&Math.abs(scrollY-overrideAt)>90&&!$("#eksplorasi").contains(document.activeElement))overrideAt=null;schedule()},{passive:true});
-const resize=()=>{dirty=true;previous=-1;schedule()};addEventListener("resize",resize,{passive:true});wide.addEventListener("change",resize);reduced.addEventListener("change",resize);document.fonts?.ready.then(resize);document.addEventListener("visibilitychange",resize);state(0,false);resize();
-})();
-</script></body></html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CULLET — Fractured Continuity</title>
+<meta name="description" content="A conceptual material studio exploring discarded glass, collectible objects and architectural space. A design by Lazarus Dev.">
+<meta name="theme-color" content="#e8eaec">
+<link rel="icon" href="last.webp">
+<link rel="preload" as="font" href="space-grotesk.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#objects">Skip to objects</a>
+<main>
+<div class="sequence">
+<div class="stage">
+<canvas hidden aria-hidden="true"></canvas>
+<section id="monolith">
+<header><a class="logo" href="#monolith">CULLET</a>
+<button hidden aria-expanded="false" aria-controls="links">Menu</button>
+<nav id="links"><a href="#studio">Studio</a><a href="#objects">Objects</a><a href="#contact">Contact</a></nav></header>
+<picture><source media="(max-aspect-ratio: 5/4), (max-width: 767px)" srcset="phone.webp"><img fetchpriority="high" src="hero.webp" alt="Cobalt glass monolith, cleaved diagonally across its face"></picture>
+<div class="intro"><h1>Nothing is<br>truly discarded.</h1><p>Experimental material studio.<br>Glass, objects and spatial works.</p></div>
+</section>
+<section id="fracture">
+<picture><source media="(max-width: 767px)" srcset="portrait.webp"><img src="macro.webp" alt="The polished edge of the same fracture at close range"></picture>
+<div><h2>Imperfection is<br>our raw material.</h2><p>Every fracture carries the memory of a previous form.</p></div>
+</section>
+</div></div>
+<section id="material">
+<h2>Broken.<br>Reformed.<br>Continued.</h2>
+<figure><img loading="lazy" src="raw.webp" alt="Loose glass cullet on a mineral worktop"><figcaption>Raw material.</figcaption></figure>
+<p>Discarded glass becomes the starting point for new forms. Its irregularities are retained, transformed and given another purpose.</p>
+<figure><img loading="lazy" src="process.webp" alt="Cullet and a cast sample inside a steel mould"><figcaption>Transformation.</figcaption></figure>
+<figure><img loading="lazy" src="portrait.webp" alt="Fold of deep blue cast glass"><figcaption>Cast surface.</figcaption></figure>
+</section>
+<section id="objects">
+<h2>Objects with<br>a previous life.</h2><p>Three studies in fracture, mass and continuity.</p>
+<article><img loading="lazy" src="fragment.webp" alt="Upright cast object with a cut diagonal face"><div><h3>Fragment</h3><small>Sculptural object</small><p>A solid form shaped by the irregularity of its own fracture.</p></div></article>
+<article><img loading="lazy" src="stratum.webp" alt="Thick glass tabletop resting on a single cast mass"><div><h3>Stratum</h3><small>Side table</small><p>Two material masses meet without concealing the boundary between them.</p></div></article>
+<article><img loading="lazy" src="fault.webp" alt="Low bench divided by an oblique seam"><div><h3>Fault</h3><small>Collectible bench</small><p>An interrupted volume that finds balance through its own discontinuity.</p></div></article>
+</section>
+<section id="spatial">
+<img loading="lazy" src="spatial.webp" alt="Translucent standing panels across a concrete gallery">
+<div><h2>Material becomes space.</h2><p>Beyond the object, glass becomes a way of shaping light, boundaries and the spaces between them.</p><small>Conceptual spatial installation.</small></div>
+</section>
+<section id="studio">
+<h2>We do not erase<br>the fracture.<br><br>We build from it.</h2>
+<img loading="lazy" src="studio.webp" alt="Sample slabs, a mould and cullet on a studio workbench">
+<div><p>CULLET is a conceptual material studio exploring the relationship between discarded glass, sculptural form and spatial experience.</p><p>Our approach treats irregularity as a starting point rather than a defect.</p></div>
+</section>
+<section id="contact">
+<img loading="lazy" src="last.webp" alt="A single remaining cobalt fragment">
+<h2>Every ending is<br>a material beginning.</h2>
+<a href="https://lazarusdev.vercel.app/layanan.html?design=cullet#pesan" target="_top">Start a conversation</a>
+</section>
+</main>
+<footer><a class="logo" href="#monolith">CULLET</a><span>A conceptual design by <a href="https://lazaruscorp.xyz/" target="_top">Lazarus Dev</a>.</span></footer>
+</body></html>

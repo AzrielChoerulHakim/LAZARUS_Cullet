@@ -1,30 +1,15 @@
 {
-  "schemaVersion": 1,
-  "project": {
-    "name": "Cullet — Fractured Continuity",
-    "audience": "Potential Lazarus clients",
-    "readerJobs": [
-      "study-transformation"
-    ],
-    "constraints": "Original illustrative material; no actual manufacturing sequence",
-    "baseline": "semantic-document"
-  },
-  "evidence": [],
-  "selections": [],
-  "noScrollReason": "No adopted registry system because this is illustrative original geometry, not a verified production sequence. Existing native scroll enhancement scrubs a qualitative shape state, with explicit controls.",
-  "rejected": [
-    {
-      "id": "data-linked-scrub",
-      "reason": "No measured data; avoid fabricated readings."
-    },
-    {
-      "id": "object-sequence-scrub",
-      "reason": "Not a documented real manufacturing sequence; use procedurally authored qualitative states."
-    }
+  "range": [
+    0,
+    0.12,
+    0.32,
+    0.68,
+    0.88,
+    1
   ],
-  "qa": {
-    "reviewedCommit": "",
-    "environment": "",
-    "checks": []
-  }
+  "stages": [
+    "Object continuity",
+    "Material immersion"
+  ],
+  "fallback": "Static hero and fracture views for narrow screens, context loss and reduced motion"
 }

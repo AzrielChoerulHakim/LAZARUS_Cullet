@@ -1,0 +1,20 @@
+{
+  "visual": {
+    "conceptMap": [
+      {
+        "id": "cullet",
+        "family": "cullet",
+        "concept": "Fractured Continuity"
+      }
+    ]
+  },
+  "voice": "English, conceptual collection",
+  "mobile": "Portrait stills, source order, menu below 768px",
+  "typography": {
+    "grammarPlan": [
+      "Object-led statement",
+      "Process verbs in three lines",
+      "Centred closing statement"
+    ]
+  }
+}

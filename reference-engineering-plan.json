@@ -1,27 +1,4 @@
 {
-  "schemaVersion": 1,
-  "project": {
-    "name": "Cullet — Fractured Continuity",
-    "audience": "Potential Lazarus clients",
-    "goal": "Demonstrate an original fictional graphic design process",
-    "readerJobs": [
-      "compare-states",
-      "show-process"
-    ],
-    "constraints": "Illustrative shape study, not real manufacturing data."
-  },
-  "evidence": [],
   "selections": [],
-  "noMechanismReason": "No imported Atlas mechanism; original qualitative material transformation, no measured process graph.",
-  "rejectedAlternatives": [
-    {
-      "id": "synchronized-process-plot",
-      "reason": "No physical measurements; retain a clearly labelled illustration progress control rather than imply factual telemetry."
-    }
-  ],
-  "qa": {
-    "reviewedCommit": "",
-    "environment": "",
-    "checks": []
-  }
+  "reason": "Source geometry with original planes and calibrated physical transmission"
 }
