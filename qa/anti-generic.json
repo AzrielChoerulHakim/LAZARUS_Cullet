@@ -1,122 +1,128 @@
 {
   "schemaVersion": 1,
-  "project": "AzrielChoerulHakim/LAZARUS_Cullet",
-  "commit": "",
-  "scope": "Full visual reconstruction; pending actual render QA.",
-  "reviewer": "single-worker",
-  "environment": "Source implementation; no invented pass status",
+  "project": "LAZARUS_Cullet",
+  "commit": "1570107e7aca4cab170be77bb66533da6ad71c26",
+  "scope": "Cobalt rebuild",
+  "reviewer": "Codex",
+  "environment": "Vercel Chromium software WebGL. Manual observations on a0194a9, automated recheck on 1570107. No device lab.",
   "comparison": {
     "status": "not-tested",
     "notes": ""
   },
-  "screenshots": [],
+  "screenshots": [
+    "hero-1440.jpg",
+    "hero-390.jpg",
+    "frame-88.jpg",
+    "page-1440.jpg",
+    "page-390.jpg"
+  ],
   "dimensions": [
     {
       "id": "identity",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "The principal silhouette has a raked cut and a stable foot.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "structure",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "Asymmetric hero and alternating studies transition into an architectural view.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "palette",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "a0194a9 macro was too uniform. Added face-depth attenuation and local bump.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "purpose-noise",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "Hero retains only three destinations, title and studio context.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "typography",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "Headline clears the silhouette at 390 and desktop.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "svg-illustration",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "Runtime uses the cast mesh, no decorative vector artwork.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "asset-rights",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "Boulder 01 by Rico Cilliers, CC0. Font and Three notices copied during build.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "motion",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "Forward/reverse samples and context loss exercise in check.mjs.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "cohesion",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "The GLB and stills share geometry and the same camera target.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "usability",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "Contact menu anchor passed at 390. Linked service returned 200 with target id.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "voice",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "Concept status explicit in studio, installation and footer.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     },
     {
       "id": "mobile",
       "status": "not-tested",
       "element": "",
-      "observation": "",
+      "observation": "12 virtual viewport checks for horizontal overflow. Mobile menu exercised at 390.",
       "rationale": "",
-      "action": "",
+      "action": "Final independent visual sign-off pending. See qa/review.md for observed subset.",
       "screenshots": []
     }
   ],
