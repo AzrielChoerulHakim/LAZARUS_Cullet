@@ -1,0 +1,15 @@
+name: Retire Cullet probe
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/retire-cullet-preview.yml']
+permissions:
+  contents: write
+jobs:
+  retire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          test "$(git ls-remote origin refs/heads/cullet-cobalt-production | cut -f1)" = 21a91518597fd9caee0837c6642e45a08bb56c3e
+          git push origin --delete cullet-cobalt-production

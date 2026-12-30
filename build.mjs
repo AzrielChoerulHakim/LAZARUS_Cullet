@@ -45,6 +45,15 @@ const server=createServer((req,res)=>{
 })
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve))
 const base='http://127.0.0.1:'+server.address().port
+import {brotliDecompressSync} from 'node:zlib'
+import {execFileSync} from 'node:child_process'
+// Vercel builds do not trigger the Lambda-specific NSS extraction.
+const libs='node_modules/@sparticuz/chromium/bin/al2023.tar.br'
+if(fs.existsSync(libs)){
+ fs.mkdirSync('/tmp/al2023',{recursive:true})
+ execFileSync('tar',['-xf','-','-C','/tmp/al2023'],{input:brotliDecompressSync(fs.readFileSync(libs))})
+ process.env.LD_LIBRARY_PATH=['/tmp/al2023/lib','/tmp/al2023','/tmp/al2023/al2023/lib',process.env.LD_LIBRARY_PATH].filter(Boolean).join(':')
+}
 const browser=await pw.launch({args:chromium.args,executablePath:await chromium.executablePath(),headless:true})
 try{
  const page=await browser.newPage()
