@@ -1,3 +1,4 @@
+import {execFileSync} from 'node:child_process'
 export async function check(page,base){
  const errors=[]
  page.on('pageerror',e=>errors.push(e.message))
@@ -28,6 +29,12 @@ export async function check(page,base){
   await page.waitForTimeout(180)
   await page.screenshot({path:'dist/frame-'+Math.round(p*100)+'.jpg'})
  }
+ // Sample the actual browser presentation at equal scroll intervals.
+ for(let i=0;i<=48;i++){
+  await page.evaluate(t=>new Promise(resolve=>{scrollTo(0,t*(document.querySelector('.sequence').offsetHeight-innerHeight));requestAnimationFrame(()=>requestAnimationFrame(()=>resolve(true)))}),i/48)
+  await page.screenshot({path:'/tmp/cullet-'+i+'.jpg',quality:89})
+ }
+ execFileSync('node_modules/@ffmpeg-installer/linux-x64/ffmpeg',['-loglevel','error','-y','-framerate','12','-i','/tmp/cullet-%d.jpg','-pix_fmt','yuv420p','-c:v','libx264','-movflags','+faststart','dist/scroll.mp4'])
  await page.evaluate(()=>document.querySelector('canvas').dispatchEvent(new Event('webglcontextlost')))
  await page.waitForSelector('canvas',{state:'hidden'})
  if(errors.length)throw Error(errors.join(','))

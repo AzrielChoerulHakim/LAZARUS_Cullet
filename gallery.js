@@ -9,17 +9,56 @@ export async function gallery(canvas,bake=false){
  const pm=new T.PMREMGenerator(renderer),env=new RoomEnvironment()
  scene.environment=pm.fromScene(env,.03).texture
  env.dispose();pm.dispose()
- scene.environmentIntensity=1.25
+ scene.environmentIntensity=.75
  const frost=0xe8eaec
  scene.background=new T.Color(frost)
  const raw=(await new GLTFLoader().loadAsync(bake?'master.glb':'monolith.glb')).scene.children[0].geometry
- const glass=new T.MeshPhysicalMaterial({color:0x365be8,metalness:0,transmission:.85,roughness:.153,ior:1.5,thickness:.82,attenuationColor:0x1738c9,attenuationDistance:1.28})
+ const chip=bake?(await new GLTFLoader().loadAsync('chip.glb')).scene.children[0].geometry:raw
+ const glass=new T.MeshPhysicalMaterial({color:0x4777ff,metalness:0,transmission:.98,roughness:.116,ior:1.5,thickness:1.36,attenuationColor:0x0726ac,attenuationDistance:.69})
+ // Project the casting's opposing surfaces onto the cut plane to estimate
+ // optical depth. Vary the polish locally at the conchoidal fracture.
+ function surface(g){
+  const a=g.attributes.position,uv=new Float32Array(a.count*2)
+  for(let i=0;i<a.count;i++){uv[2*i]=a.getX(i)+.5;uv[2*i+1]=a.getY(i)+.5}
+  g.setAttribute('uv',new T.BufferAttribute(uv,2))
+ }
+ surface(raw);if(chip!==raw)surface(chip)
+ const N=1024,texels=new Uint8Array(N*N*4),front=new Float32Array(N*N).fill(-1),back=new Float32Array(N*N).fill(1)
+ const pos=raw.attributes.position,idx=raw.index.array
+ const point=i=>[(pos.getX(i)+.5)*N,(pos.getY(i)+.5)*N,pos.getZ(i)]
+ for(let i=0;i<idx.length;i+=3){
+  const [x,y,z]=point(idx[i]),[X,Y,Z]=point(idx[i+1]),[u,v,w]=point(idx[i+2])
+  const det=(X-x)*(v-y)-(Y-y)*(u-x)
+  if(Math.abs(det)<.00001)continue
+  for(let j=Math.max(0,Math.floor(Math.min(y,Y,v)));j<=Math.min(N-1,Math.max(y,Y,v));j++)
+  for(let k=Math.max(0,Math.floor(Math.min(x,X,u)));k<=Math.min(N-1,Math.max(x,X,u));k++){
+   const b=((k-x)*(v-y)-(j-y)*(u-x))/det,c=((X-x)*(j-y)-(Y-y)*(k-x))/det
+   if(b<0||c<0||b+c>1)continue
+   const t=j*N+k,d=z+b*(Z-z)+c*(w-z)
+   front[t]=Math.max(front[t],d);back[t]=Math.min(back[t],d)
+  }
+ }
+ const {sin,cos,exp,abs}=Math
+ for(let i=0;i<N*N;i++){
+  const x=(i%N)/N-.5,y=Math.floor(i/N)/N-.5
+  const d=y-.42*x-.061,edge=exp(-abs(d)*19)
+  const wave=sin(57*x+3*cos(35*y))+sin(96*y+4*sin(48*x))+sin(184*x-74*y)
+  const ripple=sin(615*d+3*wave+sin(x*210))+sin(403*x+sin(241*y)*3)
+  const depth=Math.max(0,front[i]-back[i])
+  texels[4*i]=128+wave*7+ripple*(2+10*edge)
+  texels[4*i+1]=Math.min(255,28+depth*585+wave*7+edge*ripple*13)
+  texels[4*i+2]=190;texels[4*i+3]=255
+ }
+ const map=new T.DataTexture(texels,N,N)
+ map.magFilter=T.LinearFilter;map.minFilter=T.LinearMipmapLinearFilter;map.generateMipmaps=true;map.needsUpdate=true
+ const castGlass=glass.clone()
+ castGlass.thicknessMap=map;castGlass.bumpMap=map;castGlass.bumpScale=.00115
  const paper=new T.MeshStandardMaterial({color:0xb6b8b9,roughness:.86})
  const iron=new T.MeshStandardMaterial({color:0x333537,roughness:.48,metalness:.42})
  const add=(g,m,x=0,y=0,z=0)=>{
   const o=new T.Mesh(g,m);o.position.set(x,y,z);scene.add(o);return o
  }
- const rock=(x,y,z,w,h,d,r=0,m=glass)=>{
+ const rock=(x,y,z,w,h,d,r=0,m=castGlass)=>{
   const o=add(raw,m,x,y,z);o.scale.set(w,h,d);o.rotation.y=r;return o
  }
  const block=(x,y,z,w,h,d,m=glass,r=.009)=>{
@@ -28,7 +67,7 @@ export async function gallery(canvas,bake=false){
  const light=(x,y,z,i)=>{
   const l=new T.DirectionalLight(0xffffff,i);l.position.set(x,y,z);scene.add(l)
  }
- light(-3,5,2,2);light(4,1,2,.54);light(1,3,-3,2.6)
+ light(-3,5,2,1.1);light(4,1,2,.54);light(1,3,-3,2.6)
  const c=document.createElement('canvas');c.width=c.height=512
  let ctx=c.getContext('2d'),grad=ctx.createRadialGradient(256,256,0,256,256,256)
  grad.addColorStop(0,'#101329b0');grad.addColorStop(.48,'#10132949');grad.addColorStop(1,'#10132900')
@@ -38,7 +77,7 @@ export async function gallery(canvas,bake=false){
   const o=add(new T.PlaneGeometry(w,d),shade,x,y,z);o.rotation.x=-Math.PI/2
  }
  let main=rock(0,0,0,1,1,1,-.23)
- shadow(0,-.5,0,1.2,.93)
+ shadow(0,-.5,0,1.02,.67)
  main.updateMatrixWorld()
  const ray=new T.Raycaster(new T.Vector3(0,.03,2),new T.Vector3(0,0,-1))
  const face=ray.intersectObject(main)[0]?.point
@@ -47,7 +86,7 @@ export async function gallery(canvas,bake=false){
  function draw(p=0,mobile=false){
   const t=Math.max(0,Math.min(1,(p-.12)/.76)),v=t*t*(3-2*t)
   camera.fov=32-3*v
-  camera.position.set(.15*(1-v),.035*v,2.29*(1-v)+(face.z+.125)*v)
+  camera.position.set(.15*(1-v),.035*v,2.29*(1-v)+(face.z+.19)*v)
   camera.lookAt(0,.03*v,face.z*v)
   camera.setViewOffset(canvas.width,canvas.height,-canvas.width*(mobile?0:.145)*(1-v),0,canvas.width,canvas.height)
   camera.updateProjectionMatrix();renderer.render(scene,camera)
@@ -75,7 +114,7 @@ export async function gallery(canvas,bake=false){
    }
    for(let i=0;i<75;i++){
     const a=rand()*6.28,r=.08+rand()*.53,q=.055+rand()*.17
-    rock(Math.cos(a)*r,.28*q+(name==='raw'?0:.13),Math.sin(a)*r*.72,q,.56*q,q,rand()*6)
+    rock(Math.cos(a)*r,.28*q+(name==='raw'?0:.13),Math.sin(a)*r*.72,q,.56*q,q,rand()*6).geometry=chip
    }
    eye=[.52,1.3,1.09];target=[0,.08,0]
    if(workshop){

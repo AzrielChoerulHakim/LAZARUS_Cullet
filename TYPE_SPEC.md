@@ -1,2 +1,6 @@
-# Cullet typography
-Existing Barlow Condensed and Barlow (SIL OFL; https://github.com/google/fonts/tree/main/ofl/barlowcondensed and https://github.com/google/fonts/tree/main/ofl/barlow). Existing Google Fonts delivery with display swap; Arial Narrow/Arial/system fallback, no copied binaries. Display 700, body 400–600, controls 600. Body 17–18px, leading 1.55; body measure 48ch; tabular progress. Same-copy specimens: structural mass, fractured alignment (selected), material contrast. Selection based on the Cullet material study and clear separation between art and copy, not measured render yet. Headline wraps naturally; mobile uses rem-based clamped sizes. Six-width, contrast, fallback and 200% review pending.
+# Type study
+Space Grotesk variable Latin 300–700 with Arial fallback, IBM Plex Mono Latin regular with monospace fallback. OFL notices copied by build. English.
+1. Object-led, flush left, 700, 1.01 line height. Nothing is / truly discarded.
+2. Process stack, 600, three lines. Nothing / is truly / discarded.
+3. Centred, 600, 1.01 line height. Nothing is / truly discarded.
+Use the first for the sculpture, reserve stacked verbs for processing and centre only the end frame. Body 49ch maximum, 1.53 leading. Normal figures in captions only.

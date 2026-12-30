@@ -35,5 +35,8 @@ export async function cast(){
  let runtime=g.clone().setIndex(new T.BufferAttribute(indices,1))
  runtime.computeVertexNormals()
  console.log('Boulder triangles',g.index.count/3,indices.length/3)
- return [await exportGLB(g),await exportGLB(runtime)]
+ const [small]=MeshoptSimplifier.simplify(new Uint32Array(g.index.array),a.array,3,7200,.12)
+ const chip=g.clone().setIndex(new T.BufferAttribute(small,1))
+ chip.computeVertexNormals()
+ return [await exportGLB(g),await exportGLB(runtime),await exportGLB(chip)]
 }

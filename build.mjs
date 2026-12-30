@@ -60,8 +60,9 @@ try{
  page.on('console',m=>console.log(m.text().slice(0,180)))
  fs.writeFileSync(dir+'bake.html','<canvas></canvas>')
  await page.goto(base+'/bake.html')
- const [master,lod]=await page.evaluate(async()=> (await import('./cast.js')).cast())
- for(const [file,buf] of [['master',master],['monolith',lod]])fs.writeFileSync(dir+file+'.glb',Buffer.from(buf,'base64'))
+ const [master,lod,chip]=await page.evaluate(async()=> (await import('./cast.js')).cast())
+ for(const [file,buf] of [['master',master],['monolith',lod],['chip',chip]])fs.writeFileSync(dir+file+'.glb',Buffer.from(buf,'base64'))
+ await page.reload()
  await page.evaluate(async()=>{window.studio=await (await import('./gallery.js')).gallery(document.querySelector('canvas'),true)})
  for(const args of [['hero',1920,1200],['phone',860,980],['macro',1920,1200],['portrait',860,1075],['raw',1280,960],['process',880,960],['fragment',1100,1300],['stratum',1280,960],['fault',1800,820],['spatial',1920,1080],['studio',1100,1260],['last',520,520]]){
   const encoded=await page.evaluate(a=>{window.studio.still(...a);return document.querySelector('canvas').toDataURL().split(',')[1]},args)
@@ -71,7 +72,7 @@ try{
   await img.webp({quality:93}).toFile(dir+args[0]+'.webp')
   console.log('Rendered',...args)
  }
- for(const f of ['master.glb','bake.html','cast.js','boulder.gltf',...data.buffers.map(b=>b.uri).filter(u=>u.endsWith('.bin'))])fs.unlinkSync(dir+f)
+ for(const f of ['master.glb','chip.glb','bake.html','cast.js','boulder.gltf',...data.buffers.map(b=>b.uri).filter(u=>u.endsWith('.bin'))])fs.unlinkSync(dir+f)
  await page.goto(base)
  await (await import('./check.mjs')).check(page,base)
 }finally{await browser.close();server.close()}

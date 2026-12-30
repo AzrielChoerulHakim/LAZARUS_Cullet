@@ -68,8 +68,8 @@ footer{padding:30px var(--pad);font-size:14px}
 @media(max-aspect-ratio:5/4),(max-width:767px),(max-height:529px){
 #monolith,#fracture{height:auto;min-height:0}
 header{position:relative;inset:auto;padding:10px var(--pad);flex-wrap:wrap;gap:4px}
-#monolith{padding-bottom:50px}
-#monolith picture{height:clamp(250px,51svh,85vw)}
+#monolith{padding-bottom:clamp(50px,9svh,100px)}
+#monolith picture{height:clamp(250px,51svh,112vw)}
 .intro,#fracture div{position:static;padding:28px var(--pad) 0}
 #fracture div{padding-bottom:40px}
 #fracture picture{height:auto}
@@ -99,3 +99,12 @@ footer{flex-wrap:wrap}
 }
 @media(min-width:768px) and (max-height:529px){#monolith picture{height:54vw}h1{font-size:6vw}}
 @media(min-width:768px) and (min-aspect-ratio:5/4) and (max-aspect-ratio:3/2){h1{font-size:5.2vw}}
+
+#material figure:first-of-type img,article:nth-of-type(2) img{aspect-ratio:4/3}
+#material figure:nth-of-type(2) img{aspect-ratio:11/12}
+article:first-of-type img{aspect-ratio:11/13}
+article:last-child img{aspect-ratio:90/41}
+#studio img{aspect-ratio:55/63}
+#contact img{aspect-ratio:1}
+@media(min-width:768px){.live #fracture div{background:transparent;text-shadow:0 1px 12px #10152d;isolation:isolate}
+.live #fracture div:before{content:"";position:absolute;inset:-40% -30% 0 0;background:radial-gradient(ellipse at bottom left,#050d32ce 22%,#051751a6 51%,transparent 72%);z-index:-1}}

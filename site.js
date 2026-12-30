@@ -38,7 +38,7 @@ async function start(){
   if(!studio)studio=await (await import('./gallery.js')).gallery(canvas)
   if(!canPlay.matches||lost)return
   root.classList.add('live');canvas.hidden=false;paint()
-  if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()
+  if(location.hash&&scrollY>0&&Math.abs((document.getElementById(location.hash.slice(1))?.getBoundingClientRect().top??0)-.6*innerHeight)<12)document.getElementById(location.hash.slice(1))?.scrollIntoView()
  }catch(e){reset();console.warn('Static gallery active',e)}
  finally{pending=false}
 }
